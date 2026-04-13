@@ -1,0 +1,2 @@
+# Z Docs Chunker Dependencies
+ollama>=0.2.0

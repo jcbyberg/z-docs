@@ -1,0 +1,12 @@
+# Generated data
+data/raw-docs/
+data/processed-docs/
+data/chunks/
+data/vector-db/
+config/manifests-cache.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env

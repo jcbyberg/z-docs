@@ -1,0 +1,38 @@
+site_name: Z Docs Mega Wiki
+site_description: Local automated documentation for all your libraries
+docs_dir: ../../data/wiki
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Python:
+      - Requests: python/requests.md
+  - JavaScript:
+      - Express: javascript/express.md
+  - Go:
+      - Gin: go/gin.md
+  - Rust:
+      - Serde: rust/serde.md

@@ -1,0 +1,2 @@
+# Z Docs Brain Dependencies
+google-genai>=1.0.0
